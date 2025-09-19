@@ -1,0 +1,16 @@
+{
+  "name": "json-server-cargaison-senegal",
+  "version": "1.0.0",
+  "description": "Serveur JSON pour la gestion des cargaisons au Sénégal",
+  "main": "server.js",
+  "scripts": {
+    "start": "json-server --watch db.json --port 8000",
+    "dev": "json-server --watch db.json --port 8000 --delay 500"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  },
+  "keywords": ["json-server", "api"],
+  "author": "Votre nom",
+  "license": "MIT"
+}
